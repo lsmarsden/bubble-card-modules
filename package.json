@@ -22,20 +22,20 @@
   },
   "dependencies": {
     "@jest/globals": "^30.5.2",
-    "inquirer": "^14.3.0",
+    "inquirer": "^14.3.1",
     "js-yaml": "^5.5.0"
   },
   "devDependencies": {
     "@types/jest": "^30.0.0",
     "@types/js-yaml": "^4.0.9",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "chalk": "^6.0.1",
     "esbuild": "^0.28.2",
     "husky": "^9.1.7",
     "jest": "^30.5.2",
     "jest-environment-jsdom": "^30.5.2",
     "jest-html-reporter": "^4.4.2",
-    "lint-staged": "^17.6.1",
+    "lint-staged": "^17.6.2",
     "prettier": "^3.10.1",
     "store-js-yaml": "npm:js-yaml@4.3.2",
     "tsx": "^4.23.15",
