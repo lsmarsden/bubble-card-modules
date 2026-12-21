@@ -36,10 +36,10 @@
     "jest-environment-jsdom": "^30.5.2",
     "jest-html-reporter": "^4.4.2",
     "lint-staged": "^17.7.0",
-    "prettier": "^3.10.2",
+    "prettier": "^3.10.3",
     "store-js-yaml": "npm:js-yaml@4.3.2",
-    "tsx": "^4.23.15",
-    "typescript": "^7.0.2"
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
   },
   "lint-staged": {
     "**/*.{js,ts,yaml,yml,md,json}": [
